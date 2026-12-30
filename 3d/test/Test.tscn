@@ -2,9 +2,6 @@
 
 [ext_resource type="Shader" uid="uid://c0ocfaw34ft0b" path="res://3d/shaders/Espinho.gdshader" id="1_0acqn"]
 [ext_resource type="Shader" uid="uid://cjpy6g75rgk7v" path="res://3d/test/Portal.gdshader" id="2_mr2u5"]
-[ext_resource type="Texture2D" uid="uid://cbdx23o15eu3y" path="res://assets/pistola/textures/service_pistol_diff_4k.jpg" id="3_gtlip"]
-[ext_resource type="Texture2D" uid="uid://earisl8kc65e" path="res://assets/pistola/textures/service_pistol_arm_4k.jpg" id="4_pht2e"]
-[ext_resource type="Texture2D" uid="uid://b7u3j4tfyi6s5" path="res://assets/pistola/textures/service_pistol_nor_gl_4k.jpg" id="5_u8ika"]
 [ext_resource type="Shader" uid="uid://bnlsv854xqe54" path="res://3d/test/CellShading.gdshader" id="6_glbmj"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_0acqn"]
@@ -53,14 +50,10 @@ next_pass = SubResource("ShaderMaterial_rm7aa")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wgfqv"]
 resource_name = "service_pistol"
 cull_mode = 2
-albedo_texture = ExtResource("3_gtlip")
 metallic = 1.0
-metallic_texture = ExtResource("4_pht2e")
 metallic_texture_channel = 2
-roughness_texture = ExtResource("4_pht2e")
 roughness_texture_channel = 1
 normal_enabled = true
-normal_texture = ExtResource("5_u8ika")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_oufov"]
 _surfaces = [{

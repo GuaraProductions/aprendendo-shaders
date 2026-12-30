@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ldjpmqi1dvu2"]
 
-[ext_resource type="Script" uid="uid://dorvta8clmxqo" path="res://node_2d.gd" id="1_epypp"]
-[ext_resource type="Shader" uid="uid://bmejjvd58gfw1" path="res://MovimentoBrowniano.gdshader" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://dorvta8clmxqo" path="res://2d/scripts/node_2d.gd" id="1_epypp"]
+[ext_resource type="Shader" uid="uid://bmejjvd58gfw1" path="res://2d/shaders/fragment/MovimentoBrowniano.gdshader" id="2_0e48y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_epypp"]
 shader = ExtResource("2_0e48y")
